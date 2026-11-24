@@ -1,0 +1,27 @@
+skills/dither-motion/SKILL.md
+  s_85a4d2047c984d::t_3e54f587405da0 48
+skills/dither-motion/examples/README.md
+  s_85a4d2047c984d::t_6b576504d5b228 36
+skills/dither-motion/examples/anel-progresso/README.md
+  s_85a4d2047c984d::t_d5cbdef4ad0f40 1-66
+skills/dither-motion/examples/anel-progresso/demo.html
+  s_85a4d2047c984d::t_2e424d5bc3ff24 1-81
+skills/dither-motion/examples/anel-progresso/ring.js
+  s_85a4d2047c984d::t_afc951e398674e 1-367
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a090e9b058d592c42d478ca1a06f273bf893b58b",
+  "prompts": {},
+  "sessions": {
+    "s_85a4d2047c984d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9f24248b-74ad-4d2f-a25c-c6a0b89666c0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "oandrefelipee <contatoandrefelipeee@gmail.com>"
+    }
+  }
+}
