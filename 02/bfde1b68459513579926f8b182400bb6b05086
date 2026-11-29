@@ -1,0 +1,33 @@
+skills/dither-motion/SKILL.md
+  s_c666dacf905554::t_c5edc8c06f9253 3,39,67,71
+skills/dither-motion/examples/README.md
+  s_c666dacf905554::t_781ae5520fa7b4 38-39
+skills/dither-motion/examples/grade-tremulante.html
+  s_c666dacf905554::t_26fa0cc9bd926b 1-120
+skills/dither-motion/references/bibliotecas.md
+  s_c666dacf905554::t_84af5b28ccd18a 32,43-62,70-71
+skills/dither-motion/references/estilos-e-referencias.md
+  s_c666dacf905554::t_d0e798dd06caba 70-79
+skills/dither-motion/scripts/README.md
+  s_c666dacf905554::t_12c14e4ce4c3f6 25
+skills/dither-motion/scripts/js/flicker-grid.js
+  s_c666dacf905554::t_df7775b553cd1b 1-151
+skills/dither-motion/workflows/grade-tremulante.md
+  s_c666dacf905554::t_02616b51cbcaa0 1-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "02bfde1b68459513579926f8b182400bb6b05086",
+  "prompts": {},
+  "sessions": {
+    "s_c666dacf905554": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b4bac1c-5e65-4cc0-b5ad-ae4b156570a9",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "oandrefelipee <contatoandrefelipeee@gmail.com>"
+    }
+  }
+}
