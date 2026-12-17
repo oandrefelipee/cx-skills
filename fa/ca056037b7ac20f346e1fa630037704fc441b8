@@ -1,0 +1,41 @@
+skills/cx-mapear-ref/SKILL.md
+  s_c0715a90b416f0::t_6715cb0112ae28 1-136
+skills/cx-mapear-ref/agents/learner.md
+  s_c0715a90b416f0::t_a68f5ae9efb132 1-30
+skills/cx-mapear-ref/agents/mapper.md
+  s_c0715a90b416f0::t_6ce3509c32cbcc 1-25
+skills/cx-mapear-ref/agents/qa.md
+  s_c0715a90b416f0::t_fad2fe73ba285d 1-73
+skills/cx-mapear-ref/agents/writer.md
+  s_c0715a90b416f0::t_7f6b26389001ad 1-28
+skills/cx-mapear-ref/examples.md
+  s_c0715a90b416f0::t_93c070fee76f75 1-47
+skills/cx-mapear-ref/references/interview.md
+  s_c0715a90b416f0::t_1580d1fede792b 1-119
+skills/cx-mapear-ref/references/modes.md
+  s_c0715a90b416f0::t_20553020e28ac2 1-72
+skills/cx-mapear-ref/references/product.md
+  s_c0715a90b416f0::t_48a0587aeb746e 1-77
+skills/cx-mapear-ref/references/schema.md
+  s_c0715a90b416f0::t_07fc6f817c0110 1-107
+skills/cx-mapear-ref/references/slices.md
+  s_c0715a90b416f0::t_b233c80dd6a53d 1-73
+skills/cx-mapear-ref/references/tools.md
+  s_c0715a90b416f0::t_eebecce30b3350 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "faca056037b7ac20f346e1fa630037704fc441b8",
+  "prompts": {},
+  "sessions": {
+    "s_c0715a90b416f0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "931d8a14-f902-4736-b459-c7e56115ed9e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "oandrefelipee <contatoandrefelipeee@gmail.com>"
+    }
+  }
+}
