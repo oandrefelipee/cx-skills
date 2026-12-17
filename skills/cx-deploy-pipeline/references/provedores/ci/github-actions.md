@@ -46,7 +46,7 @@ Categoria: ci · Estado: completo
 | Data | Aprendizado |
 |---|---|
 | 2026-12-17 | Rota a mais no Blacksmith rodando o mesmo script de gates do Buildkite: o workspace repete o nome do repositório (testes que barram o nome precisam de `git worktree` em `$RUNNER_TEMP`), o repositório de 1 GB pede `fetch-depth` curto mais `fetch` da base com o token só naquele passo, e o banco que o agente fixo já tinha vira instalação sob demanda. |
-| 2026-12-17 | Org nova do GitHub vem com deploy keys desligadas: depois de transferir um repositório, as chaves dos agentes de CI respondem "Repository not found" até alguém ligar em *Settings → Deploy keys*. |
+| 2026-12-17 | Org nova do GitHub vem com deploy keys desligadas: depois de transferir um repositório, as chaves dos agentes de CI respondem "Repository not found" até alguém ligar nas configurações da organização (*Organization → Settings → Deploy keys*). |
 
 ## Fontes
 

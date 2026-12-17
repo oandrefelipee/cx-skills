@@ -29,7 +29,7 @@ Pedido comum junto com a rota nova, porque runners de terceiros exigem org. A tr
 | Antes | Depois |
 |---|---|
 | Retrato: id do repo, ponta da main, webhooks, deploy keys, segredos, variáveis, apps com acesso | Conferir o retrato item a item na casa nova |
-| Escrever a volta (transferir de volta, reapontar CI e hospedagem, `git remote`) | Org nova vem com **deploy keys desligadas** por padrão: ligar em *Settings → Deploy keys* (pede o sim do dono) |
+| Escrever a volta (transferir de volta, reapontar CI e hospedagem, `git remote`) | Org nova vem com **deploy keys desligadas** por padrão: ligar nas configurações **da organização** (*Organization → Settings → Deploy keys*, não nas do repositório) (pede o sim do dono) |
 | Combinar com o dono quais apps reinstalar (os da conta pessoal perdem acesso) | Reinstalar só nos repositórios necessários; cada app pode pedir login no site dele, que é passo do dono |
 | | Reapontar o CI que guarda a URL (pipeline do Buildkite), aceitar as duas casas na guarda de origem dos scripts, novo app da hospedagem na org (o antigo fica para a volta) |
 
