@@ -1,0 +1,19 @@
+skills/cx-deploy-pipeline/references/padroes/rota-a-mais-de-ci.md
+  s_7370daafb89598::t_9f8db1c0346043 21-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b72da590f01d760c153ac56e8eb9ae278db8906a",
+  "prompts": {},
+  "sessions": {
+    "s_7370daafb89598": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4c10bff6-bae9-4743-b4e1-aaebe2c3a3f4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "oandrefelipee <contatoandrefelipeee@gmail.com>"
+    }
+  }
+}
