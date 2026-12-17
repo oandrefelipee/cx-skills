@@ -1,0 +1,31 @@
+skills/cx-deploy-pipeline/references/padroes/rota-a-mais-de-ci.md
+  s_7370daafb89598::t_cd2f1b9937a571 1-38
+skills/cx-deploy-pipeline/references/contrato-adaptador.md
+  s_7370daafb89598::t_273f3a843c5bc9 18
+skills/cx-deploy-pipeline/references/padroes/INDEX.md
+  s_7370daafb89598::t_95f2f6f0534a33 23-24
+skills/cx-deploy-pipeline/references/provedores/ci/INDEX.md
+  s_7370daafb89598::t_62d91985e3c3b4 3
+skills/cx-deploy-pipeline/references/provedores/ci/buildkite.md
+  s_7370daafb89598::t_d712efc714cc15 59
+skills/cx-deploy-pipeline/references/provedores/ci/github-actions.md
+  s_7370daafb89598::t_49fb47b53a5e81 31-36,48-49
+skills/cx-deploy-pipeline/workflows/08-trocar-ou-acrescentar-provedor.md
+  s_7370daafb89598::t_a2bea6d7aa3e51 19-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3206cb340e257703cbaa1fe1f95d96f69b94dead",
+  "prompts": {},
+  "sessions": {
+    "s_7370daafb89598": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4c10bff6-bae9-4743-b4e1-aaebe2c3a3f4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "oandrefelipee <contatoandrefelipeee@gmail.com>"
+    }
+  }
+}
