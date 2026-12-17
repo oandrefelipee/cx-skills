@@ -18,6 +18,7 @@ Ligar um segundo CI rodando **os mesmos gates**, sem desmontar o primeiro, para 
 - O runner é descartável: o que o agente fixo já tinha (banco, navegador, cache quente) precisa ser instalado ou vir de cache. Instale sob demanda, só quando o diff pede.
 - Repositório grande: `fetch-depth` limitado e a branch base buscada à parte, com o token só no passo do `fetch` (`persist-credentials: false`), nunca gravado no `.git/config` que o código do PR lê.
 - Testes que barram um nome no caminho do checkout (privacidade, marca): o workspace do Actions repete o nome do repositório; rode numa `git worktree` em `$RUNNER_TEMP`.
+- PR de fork: barre na condição do job (`github.event.pull_request.head.repo.full_name == github.repository`), não no script. O script roda o código do PR e a guarda de origem dele só vê o checkout base.
 - Cache de dependências com pacote que se reescreve no `postinstall`: tire o pacote do cache antes do salvamento, senão o próximo job recebe a versão alterada.
 
 ## Mudar o repositório de dono (conta pessoal para organização)
@@ -30,6 +31,8 @@ Pedido comum junto com a rota nova, porque runners de terceiros exigem org. A tr
 | Escrever a volta (transferir de volta, reapontar CI e hospedagem, `git remote`) | Org nova vem com **deploy keys desligadas** por padrão: ligar em *Settings → Deploy keys* (pede o sim do dono) |
 | Combinar com o dono quais apps reinstalar (os da conta pessoal perdem acesso) | Reinstalar só nos repositórios necessários; cada app pode pedir login no site dele, que é passo do dono |
 | | Reapontar o CI que guarda a URL (pipeline do Buildkite), aceitar as duas casas na guarda de origem dos scripts, novo app da hospedagem na org (o antigo fica para a volta) |
+
+Na volta, desligue a rota nova pela variável **antes** de transferir e confira depois. Não conte com o runner de terceiro sumir fora da org: com o runner trocado para um do GitHub, o job roda em qualquer conta e recebe os segredos. Toda troca de provedor da hospedagem, na ida ou na volta, termina reconciliando o ambiente com a ponta da branch principal.
 
 **Nunca** crie outro repositório com o nome antigo na conta antiga: isso quebra o redirecionamento e a volta.
 
