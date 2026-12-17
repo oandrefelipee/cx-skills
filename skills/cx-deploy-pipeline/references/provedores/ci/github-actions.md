@@ -30,7 +30,7 @@ Categoria: ci · Estado: completo
 
 ## Runner de terceiro (Blacksmith)
 
-- `runs-on: blacksmith-2vcpu-ubuntu-2404` (ou maior); o app `blacksmith-sh` é instalado na **organização** e não atende conta pessoal. Cota grátis mensal própria; os minutos do GitHub não são gastos.
+- `runs-on: blacksmith-2vcpu-ubuntu-2404` (ou maior); o app `blacksmith-sh` é instalado na **organização**, não atende conta pessoal e precisa de acesso a cada repositório que usa o runner (sem ele, o job fica na fila). Cota grátis mensal própria; os minutos do GitHub não são gastos.
 - Logs, checks e `gh run` funcionam igual: o contrato acima não muda.
 - Deixe o rótulo numa variável do repositório (`vars.CI_RUNNER || 'blacksmith-…'`) para voltar ao `ubuntu-24.04` sem PR. Padrão completo: [rota a mais de CI](../../padroes/rota-a-mais-de-ci.md).
 
@@ -46,7 +46,7 @@ Categoria: ci · Estado: completo
 | Data | Aprendizado |
 |---|---|
 | 2026-12-17 | Rota a mais no Blacksmith rodando o mesmo script de gates do Buildkite: o workspace repete o nome do repositório (testes que barram o nome precisam de `git worktree` em `$RUNNER_TEMP`), o repositório de 1 GB pede `fetch-depth` curto mais `fetch` da base com o token só naquele passo, e o banco que o agente fixo já tinha vira instalação sob demanda. |
-| 2026-12-17 | Org nova do GitHub vem com deploy keys desligadas: depois de transferir um repositório, as chaves dos agentes de CI respondem "Repository not found" até alguém ligar nas configurações da organização (*Organization → Settings → Deploy keys*). |
+| 2026-12-17 | A transferência mantém as deploy keys do repositório, mas a **política da org** decide se elas valem, e org nova vem com ela desligada: as chaves dos agentes de CI respondem "Repository not found" até alguém ligar em *Organization → Settings → Member privileges → Deploy keys* (ou o campo `deploy_keys_enabled_for_repositories` da API da org). Depois, teste cada chave. |
 
 ## Fontes
 
