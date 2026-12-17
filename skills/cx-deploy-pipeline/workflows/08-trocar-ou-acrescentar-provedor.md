@@ -24,7 +24,7 @@ Quando o dono pede para "somar" ou "deixar dar para voltar", siga o padrão [rot
 2. Escreva a casca do CI novo chamando o mesmo script, com chave de rota por variável do repositório.
 3. No adaptador, liste as duas em `ci.rotas` e deixe `ci.requiredChecks` na antiga.
 4. Abra um PR que só liga a rota e confira as duas verdes nele; o documento da rota (chaves, custo, volta) entra no mesmo PR. Um PR verde não valida a rota.
-5. A rota nova só está validada depois de vários PRs com as duas verdes juntas **e** de um erro provocado que ela pega. A troca do check exigido e o desligamento da antiga são decisões à parte do dono, nessa ordem: primeiro o check, depois o desligamento.
+5. A rota nova só está validada depois de pelo menos 3 PRs reais com as duas verdes juntas **e** de um erro provocado que ela pega; quem declara validada é o dono, como em "Trocar o provedor de CI". A troca do check exigido e o desligamento da antiga são decisões à parte do dono, nessa ordem: primeiro o check, depois o desligamento.
 
 ## Trocar a hospedagem
 

@@ -30,7 +30,7 @@ Categoria: ci · Estado: completo
 
 ## Runner de terceiro (Blacksmith)
 
-- `runs-on: blacksmith-2vcpu-ubuntu-2404` (ou maior); o app `blacksmith-sh` é instalado na **organização**, não atende conta pessoal e precisa de acesso a cada repositório que usa o runner (sem ele, o job fica na fila). Cota grátis mensal própria; os minutos do GitHub não são gastos.
+- `runs-on: blacksmith-2vcpu-ubuntu-2404` (ou maior); o app `blacksmith-sh` é instalado na **organização**, não atende conta pessoal e precisa de acesso a cada repositório que usa o runner (sem ele, o job fica pendente e cai por tempo esgotado, cerca de 24 h). Cota grátis mensal própria; os minutos do GitHub não são gastos.
 - Logs, checks e `gh run` funcionam igual: o contrato acima não muda.
 - Deixe o rótulo numa variável do repositório (`vars.CI_RUNNER || 'blacksmith-…'`) para voltar ao `ubuntu-24.04` sem PR. Padrão completo: [rota a mais de CI](../../padroes/rota-a-mais-de-ci.md).
 
