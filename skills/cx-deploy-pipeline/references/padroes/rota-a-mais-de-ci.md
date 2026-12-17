@@ -18,7 +18,8 @@ Ligar um segundo CI rodando **os mesmos gates**, sem desmontar o primeiro, para 
 - O runner é descartável: o que o agente fixo já tinha (banco, navegador, cache quente) precisa ser instalado ou vir de cache. Instale sob demanda, só quando o diff pede.
 - Repositório grande: `fetch-depth` limitado e a branch base buscada à parte, com o token só no passo do `fetch` (`persist-credentials: false`), nunca gravado no `.git/config` que o código do PR lê.
 - Testes que barram um nome no caminho do checkout (privacidade, marca): o workspace do Actions repete o nome do repositório; rode numa `git worktree` em `$RUNNER_TEMP`.
-- PR de fork: barre na condição do job (`github.event.pull_request.head.repo.full_name == github.repository`), não no script. O script roda o código do PR e a guarda de origem dele só vê o checkout base.
+- PR de fork: a regra vale na **configuração**, porque um fork pode editar o próprio workflow. Use repositório sem fork, org sem fork de privado e a política de PR de fork desligada (`gh api repos/<dono>/<repo>/actions/permissions/fork-pr-workflows-private-repos`). A condição no job (`github.event.pull_request.head.repo.full_name == github.repository`) é a segunda barreira; o script não serve, porque roda o código do PR e a guarda de origem dele só vê o checkout base.
+- Desligar a rota não para o que já entrou: depois de virar a chave, espere ou cancele as execuções em andamento e na fila antes de considerar a rota parada.
 - Cache de dependências com pacote que se reescreve no `postinstall`: tire o pacote do cache antes do salvamento, senão o próximo job recebe a versão alterada.
 
 ## Mudar o repositório de dono (conta pessoal para organização)
