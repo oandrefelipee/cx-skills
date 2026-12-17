@@ -16,6 +16,16 @@ Fase: **depois**. Objetivo: mudar de CI ou de hospedagem, ou acrescentar um serv
 4. Peça ao humano para trocar os checks exigidos na proteção da branch; só então atualize `ci.requiredChecks` e rode `checar-config.mjs --gh`.
 5. Desligue o antigo. Segredos do novo CI: o humano cadastra no painel.
 
+## Acrescentar uma rota de CI (sem trocar)
+
+Quando o dono pede para "somar" ou "deixar dar para voltar", siga o padrão [rota a mais de CI](../references/padroes/rota-a-mais-de-ci.md):
+
+1. Extraia os gates para um script do repositório, se ainda estiverem na config do CI antigo.
+2. Escreva a casca do CI novo chamando o mesmo script, com chave de rota por variável do repositório.
+3. No adaptador, liste as duas em `ci.rotas` e deixe `ci.requiredChecks` na antiga.
+4. Abra um PR que só liga a rota e confira as duas verdes nele; o documento da rota (chaves, custo, volta) entra no mesmo PR.
+5. A troca do check exigido e o desligamento da antiga são decisões à parte do dono.
+
 ## Trocar a hospedagem
 
 1. Suba o staging no novo provedor com o mesmo SHA; `checar-health` e smoke verdes.
