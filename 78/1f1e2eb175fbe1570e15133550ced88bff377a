@@ -1,0 +1,23 @@
+skills/cx-deploy-pipeline/references/padroes/rota-a-mais-de-ci.md
+  s_7370daafb89598::t_9f9b966eecd4e0 32
+skills/cx-deploy-pipeline/references/provedores/ci/buildkite.md
+  s_7370daafb89598::t_1f63b5243e897c 59
+skills/cx-deploy-pipeline/references/provedores/ci/github-actions.md
+  s_7370daafb89598::t_9d8ca5f60d29df 49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "781f1e2eb175fbe1570e15133550ced88bff377a",
+  "prompts": {},
+  "sessions": {
+    "s_7370daafb89598": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4c10bff6-bae9-4743-b4e1-aaebe2c3a3f4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "oandrefelipee <contatoandrefelipeee@gmail.com>"
+    }
+  }
+}
