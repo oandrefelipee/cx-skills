@@ -7,6 +7,7 @@ Skills de agente para Claude Code, Codex, Cursor e outros agentes compatíveis c
 | [`cx-deploy-pipeline`](skills/cx-deploy-pipeline/SKILL.md) | Leva uma mudança de PR até produção com segurança: lê e tria o CI, trata flaky, mescla só com check verde, faz deploy com o "pode" humano, verifica health e smoke e faz rollback. Mantém o host limpo (higiene com teto, CI com Docker rootless, runner multiprojeto). Independe de provedor (adaptador do projeto), com o GitHub como fonte da verdade. Relatório HTML por PR, catálogo de provedores com aprendizados e scripts sem dependência. |
 | [`cx-actionable-ui`](skills/cx-actionable-ui/SKILL.md) | Torna telas de produto orientadas a ação: menos texto, uma ação primária, estado em selo, ajuda em ⓘ. Planeja por blocos e wireframe ASCII antes de escrever, com orçamento de palavras e regras anti-slop. Princípios, 14 leis de UX, 30 técnicas, matriz de tom, bibliografia, guia visual e scripts. |
 | [`dither-motion`](skills/dither-motion/SKILL.md) | Dither (ordered/Bayer) parado ou animado, em WebGL/shader, Canvas 2D, SVG e Python: fundos, gradient-map, hachura, transições, ilustração procedural, pixel-art e dinheiro em dither. Mini workflows, scripts, 9 exemplos HTML, bibliotecas, aprendizados e ideias de cenas (cofre, impressora de dinheiro, notas, fundo, gráfico) para se inspirar. |
+| [`cx-mapear-ref`](skills/cx-mapear-ref/SKILL.md) | Engenharia reversa de um site ou app vivo em inventário de referência (`docs/refs/{slug}/`): concorrente, padrão de uma feature ou inspiração visual. Entrevista antes de abrir o navegador, 6 mini workflows, papéis separados (mapper, writer, QA, learner), capturas com cliques aninhados e diário de navegação para reextrair sem visitar o site de novo. |
 
 ## Instalar
 
@@ -20,6 +21,7 @@ Só uma skill:
 npx skills add oandrefelipee/cx-skills --skill dither-motion
 npx skills add oandrefelipee/cx-skills --skill cx-actionable-ui
 npx skills add oandrefelipee/cx-skills --skill cx-deploy-pipeline
+npx skills add oandrefelipee/cx-skills --skill cx-mapear-ref
 ```
 
 ## O que vem na `cx-actionable-ui`
