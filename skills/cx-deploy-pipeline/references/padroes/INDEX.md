@@ -20,5 +20,7 @@ Como as peças do pipeline costumam ser montadas. Leia a lista; abra o arquivo q
   Use em: ligar um projeto novo ao agente, CI que falha no checkout.
 - **[Higiene de host e CI com Docker isolado](higiene-de-host.md):** nada acumula no host (tetos, limpeza por job e timer diário) e o CI com Docker roda rootless, num usuário e slice próprios, nunca no Docker do runtime.
   Use em: ligar um host novo, disco enchendo, CI que precisa de Docker, fila hospedada sem cota.
+- **[Rota a mais de CI](rota-a-mais-de-ci.md):** segundo CI com os mesmos gates, chave de rota por variável, check exigido só troca depois de provado, e o checklist de mudar o repositório para uma org.
+  Use em: [08](../../workflows/08-trocar-ou-acrescentar-provedor.md), fila apertada, provedor fora, runner de terceiro no Actions.
 - **[DORA leve](dora-leve.md):** quatro números por período, sem painel.
   Use em: relatório do PR, revisão mensal.

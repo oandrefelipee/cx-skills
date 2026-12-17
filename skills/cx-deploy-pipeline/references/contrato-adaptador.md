@@ -15,6 +15,7 @@ Placeholders nos comandos: `<pr>`, `<check>`, `<env>`, `<sha>`, `<versao>`.
 | `ci.rerun` | `<pr> --failed` | id da nova execução | não |
 | `ci.flaky` | - | testes instáveis conhecidos (comando, `mcp: <ferramenta>` ou `null`) | não |
 | `ci.validateConfig` | - | ok ou erros da config do CI | não |
+| `ci.rotas` | - | lista `{nome, checks, papel, desligar}` quando há mais de um CI rodando os mesmos gates ([rota a mais](padroes/rota-a-mais-de-ci.md)); `ci.requiredChecks` continua sendo a regra | não |
 | `ci.cli`, `ci.mcp` | - | nomes da CLI e do servidor MCP, quando instalados | não |
 
 ## Merge
